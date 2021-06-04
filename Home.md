@@ -1,0 +1,2 @@
+Welcome to the Manjunath-Naik-N wiki!
+Hi he was a try to get rich person But Many problem He not To reach ,rich person he try try try again try to reach rich person lastly he was not become rich person so he was try to get rich person . First he was invest 100 Rs in MPL app He was loss all cash Next Hw was try to go suscide 
